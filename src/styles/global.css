@@ -155,7 +155,7 @@ html {
   align-items: center;
   justify-content: space-between;
   width: min(1680px, 100% - clamp(3rem, 6vw, 8rem));
-  padding-block: 1.1rem;
+  padding-block: 0.5rem;
   border-bottom: 1px solid var(--lime-dim);
 }
 
@@ -492,10 +492,17 @@ html {
 
 /* ---------- Services ---------- */
 .services {
+  z-index: 1;
+  margin-bottom: -5rem;
+  padding-bottom: 5rem;
+  margin-top: -5rem;
+  padding-top: 5rem;
   position: relative;
   isolation: isolate;
   overflow: hidden;
   padding: 8rem 0;
+  clip-path: polygon(20.6% 97.57%, 18.63% 100%, 0% 100%, 0% 0%, 32.85% 0%, 35.63% 4.14%, 62.75% 4.14%, 65.5% 0%, 100% 0%, 100% 100%, 81.38% 100%, 78.79% 96.82%, 65.57% 96.82%, 62.75% 100%, 35.63% 100%, 32.85% 97.57%);
+  background-color: #000000;
 }
 
 
@@ -669,6 +676,8 @@ html {
 .testimonials {
   position: relative;
   padding: 6rem 0 8rem;
+  background: #0b0b0b;
+
 }
 
 .testimonials__art {
@@ -753,8 +762,13 @@ html {
 
 /* ---------- Footer ---------- */
 .footer {
+  position: relative;
+  z-index: 1;
+  margin-top: -5rem;
   padding-top: 5rem;
   font-size: 0.85rem;
+  clip-path: polygon(0% 7.75%, 4.71% 0%, 43.25% 0.27%, 45.81% 2.27%, 51.69% 2.27%, 54.25% 0.27%, 94.63% 0%, 100% 6.63%, 100% 100%, 0% 100%);
+  background-color: #000000
 }
 
 .footer__tagline strong {
