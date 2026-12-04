@@ -46,9 +46,9 @@ export default function Footer() {
 
         <Reveal className="footer__hq" delay={0.2}>
           <h4>CORPORATE HEADQUARTERS</h4>
-          <p>Neo-Tokyo Industrial District</p>
-          <p>Sector 07 · Innovation Tower · Level 42</p>
-          <a href="mailto:contact@cybercore.tech">contact@cybercore.tech</a>
+          <p>Industrial District</p>
+          <p>Sector 07</p>
+          <a href="mailto:contact@halomech.tech">contact@halomech.tech</a>
           <p className="footer__copy">Copyright © - Halo Mech INC, All Rights Reserved</p>
         </Reveal>
       </div>
