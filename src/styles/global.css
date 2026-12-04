@@ -155,7 +155,7 @@ html {
   align-items: center;
   justify-content: space-between;
   width: min(1680px, 100% - clamp(3rem, 6vw, 8rem));
-  padding-block: 0.5rem;
+  padding-block: 0.2rem;
   border-bottom: 1px solid var(--text);
 }
 
@@ -619,7 +619,7 @@ html {
 
 /* ---------- Sponsors ---------- */
 .sponsors {
-  padding: 8rem 0 6rem;
+  padding: 9rem 0 15rem;
 }
 
 .sponsors__row {
